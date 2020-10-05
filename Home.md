@@ -13,5 +13,5 @@ git clone https://github.com/t-sakashita/windows_policy
 以下を、PowerShellのターミナルに、コピー＆ペーストし、Enterキーを押せ。
 
 ```bash
-.¥windows_policy/group_policy.bat
+.¥windows_policy¥group_policy.bat
 ```
